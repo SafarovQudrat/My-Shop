@@ -55,3 +55,4 @@ npm run build
 npm run preview
 ```
 # My-Shop
+# My-Shop POS Web App
