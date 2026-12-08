@@ -1,0 +1,58 @@
+import type { Debtor } from "@/types";
+
+export const mockDebtors: Debtor[] = [
+  {
+    id: "db1",
+    fullName: "John Smith",
+    phone: "+1 555-0100",
+    debtAmount: 125.5,
+    dueDate: "2026-08-22",
+    smsReminderSent: true,
+    branchId: "b1",
+  },
+  {
+    id: "db2",
+    fullName: "Maria Garcia",
+    phone: "+1 555-0200",
+    debtAmount: 45.0,
+    dueDate: "2026-08-22",
+    smsReminderSent: false,
+    branchId: "b2",
+  },
+  {
+    id: "db3",
+    fullName: "Peter Anderson",
+    phone: "+1 555-0300",
+    debtAmount: 230.0,
+    dueDate: "2026-08-15",
+    smsReminderSent: true,
+    branchId: "b1",
+  },
+  {
+    id: "db4",
+    fullName: "Sophie Martin",
+    phone: "+1 555-0400",
+    debtAmount: 78.25,
+    dueDate: "2026-08-25",
+    smsReminderSent: false,
+    branchId: "b3",
+  },
+  {
+    id: "db5",
+    fullName: "Carlos Rivera",
+    phone: "+1 555-0500",
+    debtAmount: 310.0,
+    dueDate: "2026-08-10",
+    smsReminderSent: true,
+    branchId: "b2",
+  },
+  {
+    id: "db6",
+    fullName: "Nina Patel",
+    phone: "+1 555-0600",
+    debtAmount: 52.0,
+    dueDate: "2026-08-22",
+    smsReminderSent: true,
+    branchId: "b1",
+  },
+];
